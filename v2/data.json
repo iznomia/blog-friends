@@ -1,0 +1,40 @@
+{
+  "version": "v2",
+  "content": [
+    {
+      "title": "iznomia",
+      "url": "https://iznomia.com",
+      "icon": "https://iznomia.com/images/avatar/iznomia.jpg",
+      "snapshot": "",
+      "description": "我们终将从时光归来，为宇宙奏响遗忘的镇魂曲。",
+      "feed": "https://iznomia.com/atom.xml",
+      "posts": [
+        {
+          "title": "2026-12-17(#25)：极乐净土",
+          "link": "https://iznomia.com/posts/87e0b98/",
+          "published": "2026-12-17 08:00"
+        },
+        {
+          "title": "ICPC 2026 香港站记录",
+          "link": "https://iznomia.com/posts/ff3c3178/",
+          "published": "2026-12-13 08:00"
+        },
+        {
+          "title": "2026-12-11(#24)：风暴将至",
+          "link": "https://iznomia.com/posts/de255826/",
+          "published": "2026-12-11 08:00"
+        }
+      ],
+      "issue_number": 1,
+      "labels": [
+        {
+          "name": "博主",
+          "color": "1f1e33",
+          "hue": 243,
+          "saturation": 26,
+          "lightness": 16
+        }
+      ]
+    }
+  ]
+}
